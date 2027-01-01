@@ -26,11 +26,11 @@ h1{font-size:clamp(70px,7.5vw,122px);line-height:.94;letter-spacing:-.085em;marg
 .about{border-bottom:1px solid var(--line)}.about .eyebrow,.approach .eyebrow,.brand-work .eyebrow{color:#64754b}.contact{background:#cdf454;color:#111}.contact .eyebrow,.contact p:not(.eyebrow){color:#354718}.contact-email{border-color:#111}.contact-email:hover,.contact-links a:hover{color:#394f00}
 .site-footer{background:#101112;color:#b7bdb8;width:100%;max-width:none;padding:28px max(32px,calc((100vw - 1240px)/2))}.site-footer .wordmark{color:#fff}
 .partner-list .atria-logo{overflow:hidden;background:#fcf5f9}.partner-list .atria-logo picture{display:block;width:100%;height:100%}.partner-list .atria-logo img{width:100%;height:100%;object-fit:contain}
-.partner-list .openart-logo,.partner-list .grok-logo{overflow:hidden}
-.partner-list .openart-logo{background:#fff}
+.partner-list .openart-logo,.partner-list .grok-logo,.partner-list .weave-logo{overflow:hidden}
+.partner-list .openart-logo,.partner-list .weave-logo{background:#fff}
 .partner-list .grok-logo{background:#050505;border-color:#050505}
-.partner-list .openart-logo img,.partner-list .grok-logo img{width:100%;height:100%;object-fit:contain;padding:8px}
-.partner-list .grok-logo img{padding:10px}
+.partner-list .openart-logo img,.partner-list .grok-logo img,.partner-list .weave-logo img{width:100%;height:100%;object-fit:contain;padding:8px}
+.partner-list .grok-logo img,.partner-list .weave-logo img{padding:10px}
 @media(max-width:1100px){.partners{display:block}.partner-list{margin-top:20px;flex-wrap:wrap}}
 .brand-preview:after{content:'';position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#0008);pointer-events:none}.brand-preview .brand-still{object-position:center 35%}.brand-grid .card-meta{gap:12px;flex-wrap:wrap}.brand-grid .card-meta span:last-child{color:#70796c}
 @media(max-width:1000px){.hero{grid-template-columns:1fr .85fr;min-height:590px}.portrait-card,.portrait-card img{min-height:590px}.hero-copy{padding-block:75px}.hero h1{font-size:clamp(60px,7.8vw,88px)}h1 em{white-space:normal}}

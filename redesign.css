@@ -26,15 +26,33 @@ h1{font-size:clamp(70px,7.5vw,122px);line-height:.94;letter-spacing:-.085em;marg
 .about{border-bottom:1px solid var(--line)}.about .eyebrow,.approach .eyebrow,.brand-work .eyebrow{color:#64754b}.contact{background:#cdf454;color:#111}.contact .eyebrow,.contact p:not(.eyebrow){color:#354718}.contact-email{border-color:#111}.contact-email:hover,.contact-links a:hover{color:#394f00}
 .site-footer{background:#101112;color:#b7bdb8;width:100%;max-width:none;padding:28px max(32px,calc((100vw - 1240px)/2))}.site-footer .wordmark{color:#fff}
 .partner-list .atria-logo{overflow:hidden;background:#fcf5f9}.partner-list .atria-logo picture{display:block;width:100%;height:100%}.partner-list .atria-logo img{width:100%;height:100%;object-fit:contain}
+.partner-list li{overflow:hidden;padding:8px;box-sizing:border-box}
+.partner-list img,.partner-list picture img{display:block;width:auto;height:auto;max-width:90px;max-height:48px;object-fit:contain;object-position:center}
+.partner-list picture{width:100%;height:100%;display:grid;place-items:center}
+.partner-list .atria-logo img{width:auto;height:auto;max-width:90px;max-height:48px}
 .partner-list .openart-logo,.partner-list .grok-logo,.partner-list .weave-logo{overflow:hidden}
 .partner-list .openart-logo,.partner-list .weave-logo{background:#fff}
 .partner-list .grok-logo{background:#050505;border-color:#050505}
-.partner-list .openart-logo img,.partner-list .grok-logo img,.partner-list .weave-logo img{width:100%;height:100%;object-fit:contain;padding:8px}
-.partner-list .grok-logo img,.partner-list .weave-logo img{padding:10px}
+.partner-list .openart-logo img,.partner-list .grok-logo img,.partner-list .weave-logo img{width:auto;height:auto;max-width:90px;max-height:48px;padding:0}
+.featured-reels .slide-hint{color:#a8b2a7}.featured-reels .slide-controls button{border-color:#626d60}
+#main section[id],#work,#about,#contact,#top,#top-reels,#editing-style,.latest,.brand-work,.featured-reels{scroll-margin-top:88px}
+.contact-cta{margin-top:4px}
+.contact .button.dark{background:#101112;color:#fff;border-color:#101112}
+.contact .button.dark:hover{background:#fff;color:#111;border-color:#fff}
+.contact-address{margin:18px auto 0;font-weight:700}
+.contact-address a{color:#111;text-decoration:underline;text-underline-offset:3px}
+video:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.campaign-analytics{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.campaign-label{margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#566512}
+.campaign-analytics dl{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;margin:0}
+.campaign-analytics div{min-width:0}
+.campaign-analytics dt{font-size:10px;font-weight:700;letter-spacing:.04em;color:#636b6a}
+.campaign-analytics dd{margin:2px 0 0;font:700 18px/1.1 'Space Grotesk',Arial,sans-serif;letter-spacing:-.04em;color:#17191a}
 @media(max-width:1100px){.partners{display:flex}.partner-list{margin-top:0;flex-wrap:wrap;justify-content:center}}
 .brand-preview:after{content:'';position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#0008);pointer-events:none}.brand-preview .brand-still{object-position:center 35%}.brand-grid .card-meta{gap:12px;flex-wrap:wrap}.brand-grid .card-meta span:last-child{color:#70796c}
 @media(max-width:1000px){.hero{grid-template-columns:1fr .85fr;min-height:590px}.portrait-card,.portrait-card img{min-height:590px}.hero-copy{padding-block:75px}.hero h1{font-size:clamp(60px,7.8vw,88px)}h1 em{white-space:normal}}
-@media(max-width:700px){.wrap{width:min(100% - 36px,550px)}.site-header{height:65px;padding-inline:18px}.hero{display:flex;flex-direction:column;padding:0;min-height:0}.hero-copy{padding:54px 18px 48px}.hero h1{font-size:clamp(62px,15vw,88px);margin:26px 0}.lifetime-views{margin-top:18px;padding-top:16px}.lifetime-views strong{font-size:36px}.portrait-card{min-height:0;height:460px}.portrait-card img{min-height:0;height:460px;object-position:center 28%}.portrait-card figcaption{padding:20px}.marquee .wrap{justify-content:center}.partners{padding-block:45px}.partner-list{flex-wrap:wrap;justify-content:center}.partner-list li{width:74px;height:58px}.partner-list .text-logo{width:108px}.partner-list .atria-logo{font-size:19px}.section-pad{padding-block:66px}.section-head h2,.about h2,.contact h2{font-size:clamp(43px,10vw,61px)}.latest-grid,.brand-grid,.tab-grid,.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tab-feature{margin-top:58px;padding-top:35px}.approach-grid{grid-template-columns:1fr}.approach-grid article{padding-bottom:10px}.approach-grid h3{margin-top:15px}.site-footer{padding-inline:18px}}
+@media(max-width:700px){.wrap{width:min(100% - 36px,550px)}.site-header{height:65px;padding-inline:18px}.hero,.site-footer{width:100%;max-width:none;margin-inline:0}.hero{display:flex;flex-direction:column;padding:0;min-height:0}.hero-copy{padding:54px 18px 48px}.hero h1{font-size:clamp(62px,15vw,88px);margin:26px 0}.lifetime-views{margin-top:18px;padding-top:16px}.lifetime-views strong{font-size:36px}.portrait-card{min-height:0;height:460px}.portrait-card img{min-height:0;height:460px;object-position:center 28%}.portrait-card figcaption{padding:20px}.marquee .wrap{justify-content:center}.partners{padding-block:45px}.partner-list{flex-wrap:wrap;justify-content:center}.partner-list li{width:74px;height:58px;padding:6px}.partner-list img,.partner-list picture img,.partner-list .atria-logo img,.partner-list .openart-logo img,.partner-list .grok-logo img,.partner-list .weave-logo img{max-width:60px;max-height:44px}.partner-list .text-logo{width:108px}.partner-list .atria-logo{font-size:19px}.section-pad{padding-block:66px}.section-head h2,.about h2,.contact h2{font-size:clamp(43px,10vw,61px)}.latest-grid,.brand-grid,.tab-grid,.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tab-feature{margin-top:58px;padding-top:35px}.approach-grid{grid-template-columns:1fr}.approach-grid article{padding-bottom:10px}.approach-grid h3{margin-top:15px}.site-footer{padding:28px 18px}nav{gap:12px}nav a:nth-child(2){display:inline}#main section[id],#work,#about,#contact,#top,#top-reels,#editing-style,.latest,.brand-work,.featured-reels{scroll-margin-top:80px}}
+@media(max-width:360px){.wordmark{font-size:24px}nav{gap:8px}nav a{font-size:9px;letter-spacing:.03em}.nav-cta{padding:8px 9px}}
 @media(max-width:460px){.latest-grid,.brand-grid,.tab-grid,.featured-grid{grid-template-columns:1fr}.latest .video-card{max-width:440px}.video-card video,.drive-preview,.video-card iframe{aspect-ratio:9/13}.brand-grid .load-video,.brand-grid video{aspect-ratio:9/13}.tab-grid video{aspect-ratio:9/16}.hero-actions{gap:9px}.hero-actions .button{min-width:0;flex:1;gap:8px;padding:14px 13px;font-size:11px}.card-copy h3{font-size:22px}.site-footer p{display:none}}
 
 .slide-controls{display:none}

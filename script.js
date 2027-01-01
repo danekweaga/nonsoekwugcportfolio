@@ -1,3 +1,13 @@
+function pauseOtherVideos(current) {
+  document.querySelectorAll('video').forEach((video) => {
+    if (video !== current && !video.paused) video.pause();
+  });
+}
+
+document.addEventListener('play', (event) => {
+  if (event.target instanceof HTMLVideoElement) pauseOtherVideos(event.target);
+}, true);
+
 document.querySelectorAll('.load-video').forEach((preview) => {
   const button = preview.querySelector('button');
   button.addEventListener('click', () => {
@@ -6,9 +16,12 @@ document.querySelectorAll('.load-video').forEach((preview) => {
     video.controls = true;
     video.playsInline = true;
     video.preload = 'metadata';
+    video.tabIndex = 0;
     video.setAttribute('aria-label', preview.dataset.label.replace(/^Play /, ''));
     preview.replaceWith(video);
-    video.play().catch(() => { video.focus(); });
+    pauseOtherVideos(video);
+    video.play().catch(() => {});
+    video.focus();
   });
 });
 

@@ -5,10 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101112">
   <meta name="description" content="Nonso creates short-form tech and AI videos, product demos, and creator-led ads for software brands and agencies.">
-  <title>Nonso | UGC for Tech & AI Brands</title>
-  <meta property="og:title" content="Nonso | Tech & AI UGC Creator">
+  <title>Nonso | UGC for Tech &amp; AI Brands</title>
+  <link rel="canonical" href="https://nonsoekwugcportfolio.vercel.app/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nonsoekwugcportfolio.vercel.app/">
+  <meta property="og:title" content="Nonso | Tech &amp; AI UGC Creator">
   <meta property="og:description" content="Creator-led videos, brand work, and short-form editing for tech and AI.">
-  <meta property="og:image" content="media/nonso-portrait.jpg">
+  <meta property="og:image" content="https://nonsoekwugcportfolio.vercel.app/media/share-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nonso, tech and AI UGC creator">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="redesign.css">
   <script src="script.js" defer></script>
@@ -31,22 +41,22 @@
         <h1 id="hero-title">I make tech <em>worth watching.</em></h1>
         <p class="hero-lede">I'm Nonso. I make short videos that show people why your app or AI tool is worth trying.</p>
         <p class="hero-support">On camera. Behind the edit. Built for the feed.</p>
-        <p class="lifetime-views" aria-label="323,000 lifetime UGC views">
+        <p class="lifetime-views">
           <strong>323,000</strong>
           <span>Lifetime UGC views</span>
         </p>
         <div class="hero-actions">
           <a class="button dark" href="#work">Watch the videos <span aria-hidden="true">↓</span></a>
-          <a class="button light" href="mailto:nonsoekwsocials@gmail.com?subject=UGC%20project%20for%20Nonso">Work with me <span aria-hidden="true">↗</span></a>
+          <a class="button light" href="mailto:nonsoekwsocials@gmail.com?subject=UGC%20project%20for%20Nonso&amp;body=Product%3A%0AAudience%3A%0AGoal%3A%0ADeadline%3A%0ABudget%3A%0A">Work with me <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <figure class="portrait-card">
-        <img src="media/nonso-portrait.jpg" alt="Nonso, tech UGC creator" width="896" height="1195" fetchpriority="high">
+        <picture><source srcset="media/nonso-portrait.webp" type="image/webp"><img src="media/nonso-portrait.jpg" alt="Nonso, tech UGC creator" width="896" height="1195" fetchpriority="high"></picture>
         <figcaption><span>NONSO / @nonsocodes_</span><span>HALIFAX, CANADA</span></figcaption>
       </figure>
     </section>
 
-    <div class="marquee" aria-label="Areas of work"><div class="wrap">PRODUCT DEMOS <span>✳</span> TECH COMMENTARY <span>✳</span> CREATOR ADS <span>✳</span> AI TOOLS</div></div>
+    <div class="marquee"><div class="wrap">PRODUCT DEMOS <span aria-hidden="true">✳</span> TECH COMMENTARY <span aria-hidden="true">✳</span> CREATOR ADS <span aria-hidden="true">✳</span> AI TOOLS</div></div>
 
     <section class="partners wrap" aria-labelledby="partners-title">
       <div class="section-intro compact"><p class="eyebrow">Selected partners</p><h2 id="partners-title">Brands I've worked with</h2></div>
@@ -65,9 +75,9 @@
       <div class="wrap">
         <div class="section-head">
           <div><p class="eyebrow">01 / BRAND CREATIVE</p><h2 id="brand-title">Made for brands<span class="accent">.</span></h2></div>
-          <p>A Teamily list, an Atria walkthrough, and a Tab social series.</p>
+          <p>A list video, a product explainer, and a social series of 27 videos.</p>
         </div>
-        <div class="video-grid brand-grid mobile-slides" id="brand-slides" aria-label="Brand videos" tabindex="0">
+        <div class="video-grid brand-grid mobile-slides" id="brand-slides" role="group" aria-label="Brand videos" tabindex="0">
           <article class="video-card">
             <div class="load-video brand-preview teamily-preview" data-src="media/teamily-ad.mp4" data-label="Play Teamily video">
               <img class="brand-still" src="media/teamily-poster.jpg" alt="Nonso presenting student tech picks" loading="lazy">
@@ -76,7 +86,7 @@
             <div class="card-copy">
               <div class="card-meta"><span>TEAMILY / LIST FORMAT</span><span>ON CAMERA + EDIT</span></div>
               <h3>Student tech picks</h3>
-              <p>Teamily list video. I talk to camera and show items such as a Logitech MX Master 3S, a TI-84, and a Class Scheduler screen.</p>
+              <p>A fast list of student picks, with Teamily's Class Scheduler worked in as one of them.</p>
             </div>
           </article>
           <article class="video-card">
@@ -87,27 +97,22 @@
             <div class="card-copy">
               <div class="card-meta"><span>ATRIA / EXPLAINER</span><span>ON CAMERA + EDIT</span></div>
               <h3>Atria</h3>
-              <p>Atria explainer. I talk to camera and show Atria ad cards, then an on-screen 1,000 free credits note.</p>
-              <div class="campaign-analytics">
-                <p class="campaign-label">Campaign analytics, updated through Dec 2</p>
-                <dl>
-                  <div><dt>Paid out</dt><dd>$316</dd></div>
-                  <div><dt>Impressions</dt><dd>20.7k</dd></div>
-                  <div><dt>Earned</dt><dd>$116.47</dd></div>
-                  <div><dt>Link clicks</dt><dd>451</dd></div>
-                  <div><dt>3-second views</dt><dd>6.1k</dd></div>
-                  <div><dt>Hold rate</dt><dd>5.7%</dd></div>
-                  <div><dt>Hook rate</dt><dd>29.4%</dd></div>
-                  <div><dt>Days live</dt><dd>16</dd></div>
-                  <div><dt>Link CTR</dt><dd>2.18%</dd></div>
-                  <div><dt>Avg watch time (est.)</dt><dd>16.3%</dd></div>
-                </dl>
-              </div>
+              <p>A to-camera walkthrough of Atria's ad library and its breakdown of winning ad angles.</p>
             </div>
           </article>
         </div>
         <div class="slide-controls" data-slides="brand-slides"><span class="slide-hint">Swipe to explore</span><span class="slide-count" aria-live="polite">01 / 02</span><button type="button" class="slide-prev" aria-label="Previous brand video">←</button><button type="button" class="slide-next" aria-label="Next brand video">→</button></div>
-        <div class="tab-feature" aria-labelledby="tab-title">
+        <div class="results" role="group" aria-labelledby="atria-results-title">
+          <h3 class="results-title" id="atria-results-title">Atria campaign results</h3>
+          <dl class="tab-stats results-stats">
+            <div><dt>Impressions</dt><dd>20.7K</dd></div>
+            <div><dt>Link clicks</dt><dd>451</dd></div>
+            <div><dt>Link CTR</dt><dd>2.18%</dd></div>
+            <div><dt>Hook rate</dt><dd>29.4%</dd></div>
+          </dl>
+          <p class="tab-platforms">16 days live. Results through December 2, 2026. Hook rate is 3-second views divided by impressions.</p>
+        </div>
+        <div class="tab-feature" role="group" aria-labelledby="tab-title">
           <p class="eyebrow">TAB / NOV 10-25, 2026</p>
           <h3 id="tab-title">27 videos in 16 days.</h3>
           <p class="tab-body">I made a fast-moving short-form series for Tab, built around questions, lists and hooks people could take straight to their group chat.</p>
@@ -118,7 +123,7 @@
           </dl>
           <p class="tab-platforms">Facebook, Instagram and TikTok</p>
           <p class="tab-picks">Four picks from the series</p>
-          <div class="video-grid tab-grid mobile-slides" id="tab-slides" aria-label="Tab videos" tabindex="0">
+          <div class="video-grid tab-grid mobile-slides" id="tab-slides" role="group" aria-label="Tab videos" tabindex="0">
             <article class="video-card"><video controls playsinline preload="none" poster="media/tab-group-chat-falling.jpg" aria-label="If your group chat is falling off video"><source src="media/tab-group-chat-falling.mp4" type="video/mp4">Your browser does not support video playback.</video><div class="card-copy"><div class="card-meta"><span>TAB / GROUP CHAT</span><time datetime="2026-11-25">NOV 25</time></div><h4>If your group chat is falling off</h4></div></article>
             <article class="video-card"><video controls playsinline preload="none" poster="media/tab-10-out-of-10.jpg" aria-label="10 out of 10 questions to drop in the group chat video"><source src="media/tab-10-out-of-10.mp4" type="video/mp4">Your browser does not support video playback.</video><div class="card-copy"><div class="card-meta"><span>TAB / CONVERSATION STARTERS</span><time datetime="2026-11-25">NOV 25</time></div><h4>10 out of 10 questions to drop in the group chat</h4></div></article>
             <article class="video-card"><video controls playsinline preload="none" poster="media/tab-questions-ask.jpg" aria-label="10/10 questions you need to ask your group chat video"><source src="media/tab-questions-ask.mp4" type="video/mp4">Your browser does not support video playback.</video><div class="card-copy"><div class="card-meta"><span>TAB / CONVERSATION STARTERS</span><time datetime="2026-11-23">NOV 23</time></div><h4>10/10 questions you need to ask your group chat</h4></div></article>
@@ -133,23 +138,23 @@
       <div class="wrap">
         <div class="section-head">
           <div><p class="eyebrow">02 / TOP REELS</p><h2 id="top-reels-title">Top Reels<span class="accent">.</span></h2></div>
-          <p>AI video experiments made for Instagram.</p>
+          <p>AI anime edits made as an OpenArt partner and posted on @createwithnonso.</p>
         </div>
-        <div class="video-grid featured-grid mobile-slides" id="featured-slides" aria-label="Top Reels" tabindex="0">
+        <div class="video-grid featured-grid mobile-slides" id="featured-slides" role="group" aria-label="Top Reels" tabindex="0">
           <article class="video-card">
-            <video controls playsinline preload="none" poster="media/reel-dhtz-openart.jpg" aria-label="GPT plus OpenArt Reel"><source src="media/reel-dhtz-openart.mp4" type="video/mp4">Your browser does not support video playback.</video>
+            <video controls playsinline preload="none" poster="media/reel-dhtz-openart.jpg" aria-label="Beerus vs Akaza Reel"><source src="media/reel-dhtz-openart.mp4" type="video/mp4">Your browser does not support video playback.</video>
             <div class="card-copy">
-              <div class="card-meta"><span>43.8k views</span><a href="https://www.instagram.com/reel/DhTz_TEoIa_/" target="_blank" rel="noopener noreferrer" aria-label="View GPT plus OpenArt Reel on Instagram">View on Instagram ↗</a></div>
-              <h3>GPT + OpenArt</h3>
-              <p>Anime fight scenes under a GPT 6.3 Astra, OpenArt Kling 4.5, and Anime Studio title, then an OpenArt prompt in ChatGPT.</p>
+              <div class="card-meta"><span>43.8k views</span><a href="https://www.instagram.com/reel/DhTz_TEoIa_/" target="_blank" rel="noopener noreferrer" aria-label="View Beerus vs Akaza Reel on Instagram">View on Instagram ↗</a></div>
+              <h3>Beerus vs Akaza</h3>
+              <p>An anime fight made with AI. I show the result first, then the GPT and OpenArt workflow behind it.</p>
             </div>
           </article>
           <article class="video-card">
-            <video controls playsinline preload="none" poster="media/reel-dhug-openart.jpg" aria-label="OpenArt anime Reel"><source src="media/reel-dhug-openart.mp4" type="video/mp4">Your browser does not support video playback.</video>
+            <video controls playsinline preload="none" poster="media/reel-dhug-openart.jpg" aria-label="Goku vs Gojo Reel"><source src="media/reel-dhug-openart.mp4" type="video/mp4">Your browser does not support video playback.</video>
             <div class="card-copy">
-              <div class="card-meta"><span>REEL</span><a href="https://www.instagram.com/reel/DhUg3Cpvr2O/" target="_blank" rel="noopener noreferrer" aria-label="View OpenArt anime Reel on Instagram">View on Instagram ↗</a></div>
-              <h3>OpenArt anime cut</h3>
-              <p>Goku and Gojo scenes under the same GPT and OpenArt title, then the OpenArt agent page and a ChatGPT prompt.</p>
+              <div class="card-meta"><span>REEL</span><a href="https://www.instagram.com/reel/DhUg3Cpvr2O/" target="_blank" rel="noopener noreferrer" aria-label="View Goku vs Gojo Reel on Instagram">View on Instagram ↗</a></div>
+              <h3>Goku vs Gojo</h3>
+              <p>The same idea with a new matchup, plus a look at the OpenArt agent and the prompt.</p>
             </div>
           </article>
         </div>
@@ -157,28 +162,103 @@
       </div>
     </section>
 
+    <section class="instagram section-pad" id="instagram" aria-labelledby="instagram-title">
+      <div class="wrap">
+        <p class="eyebrow">03 / INSTAGRAM @nonsocodes_</p>
+        <h2 id="instagram-title"><span class="ig-total">207K+</span> views across 119 reels.</h2>
+        <p class="ig-intro">Tech, AI and internet stories from my personal brand.</p>
+        <div class="reel-groups">
+          <div>
+            <h3>Selected Reels</h3>
+            <!-- To name a Reel: <strong>Title</strong><span>Aug 2026</span>, and start its aria-label with the title. -->
+            <ul class="reel-list">
+            <li><a class="reel-row" href="https://www.instagram.com/reel/DbvrB1IOv96/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Reel from Aug 2026, 14.4K views, opens in a new tab">
+              <span class="reel-views">14.4K<small>views</small></span>
+              <span class="reel-info"><strong>August 2026</strong></span>
+              <span class="reel-go" aria-hidden="true">↗</span>
+            </a></li>
+            <li><a class="reel-row" href="https://www.instagram.com/reel/DbLPiaKRPZk/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Reel from Jul 2026, 5.8K views, opens in a new tab">
+              <span class="reel-views">5.8K<small>views</small></span>
+              <span class="reel-info"><strong>July 2026</strong></span>
+              <span class="reel-go" aria-hidden="true">↗</span>
+            </a></li>
+            <li><a class="reel-row" href="https://www.instagram.com/reel/Dcro3S_JeFd/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Reel from Aug 2026, 5.8K views, opens in a new tab">
+              <span class="reel-views">5.8K<small>views</small></span>
+              <span class="reel-info"><strong>August 2026</strong></span>
+              <span class="reel-go" aria-hidden="true">↗</span>
+            </a></li>
+            <li><a class="reel-row" href="https://www.instagram.com/reel/DcyzWRQpir0/" target="_blank" rel="noopener noreferrer" aria-label="My AI tools list, 4.2K views, Sep 2026, opens in a new tab">
+              <span class="reel-views">4.2K<small>views</small></span>
+              <span class="reel-info"><strong>My AI tools list</strong><span>Sep 2026</span></span>
+              <span class="reel-go" aria-hidden="true">↗</span>
+            </a></li>
+            <li><a class="reel-row" href="https://www.instagram.com/reel/DbOO0-AOse2/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Reel from Jul 2026, 3.5K views, opens in a new tab">
+              <span class="reel-views">3.5K<small>views</small></span>
+              <span class="reel-info"><strong>July 2026</strong></span>
+              <span class="reel-go" aria-hidden="true">↗</span>
+            </a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Best recent, Oct to Dec 2026</h3>
+            <ul class="reel-list">
+            <li><a class="reel-row" href="https://www.instagram.com/reel/DgAZ56pkRMg/" target="_blank" rel="noopener noreferrer" aria-label="GTA 6 is turning players into good boyfriends, 3.7K views, Nov 2026, opens in a new tab">
+              <span class="reel-views">3.7K<small>views</small></span>
+              <span class="reel-info"><strong>GTA 6 is turning players into good boyfriends</strong><span>Nov 2026</span></span>
+              <span class="reel-go" aria-hidden="true">↗</span>
+            </a></li>
+            <li><a class="reel-row" href="https://www.instagram.com/reel/DgnB2HOh4wz/" target="_blank" rel="noopener noreferrer" aria-label="The police bug that made GTA fun, 2.3K views, Dec 2026, opens in a new tab">
+              <span class="reel-views">2.3K<small>views</small></span>
+              <span class="reel-info"><strong>The police bug that made GTA fun</strong><span>Dec 2026</span></span>
+              <span class="reel-go" aria-hidden="true">↗</span>
+            </a></li>
+            <li><a class="reel-row" href="https://www.instagram.com/reel/De2TrImvcD4/" target="_blank" rel="noopener noreferrer" aria-label="Someone used AI to copy Escape the Walls, 2.2K views, Oct 2026, opens in a new tab">
+              <span class="reel-views">2.2K<small>views</small></span>
+              <span class="reel-info"><strong>Someone used AI to copy Escape the Walls</strong><span>Oct 2026</span></span>
+              <span class="reel-go" aria-hidden="true">↗</span>
+            </a></li>
+            <li><a class="reel-row" href="https://www.instagram.com/reel/DgG40tgACrF/" target="_blank" rel="noopener noreferrer" aria-label="Jensen returns as Nvidia CEO, 2.2K views, Nov 2026, opens in a new tab">
+              <span class="reel-views">2.2K<small>views</small></span>
+              <span class="reel-info"><strong>Jensen returns as Nvidia CEO</strong><span>Nov 2026</span></span>
+              <span class="reel-go" aria-hidden="true">↗</span>
+            </a></li>
+            <li><a class="reel-row" href="https://www.instagram.com/reel/DezPU6ORqkv/" target="_blank" rel="noopener noreferrer" aria-label="What I learned at an RBC networking event, 2K views, Oct 2026, opens in a new tab">
+              <span class="reel-views">2K<small>views</small></span>
+              <span class="reel-info"><strong>What I learned at an RBC networking event</strong><span>Oct 2026</span></span>
+              <span class="reel-go" aria-hidden="true">↗</span>
+            </a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="ig-foot">
+          <p>Instagram views as of December 31, 2026.</p>
+          <a class="button light" href="https://www.instagram.com/nonsocodes_/" target="_blank" rel="noopener noreferrer">See more on Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
     <section class="latest section-pad" id="editing-style" aria-labelledby="latest-title">
       <div class="wrap">
         <div class="section-head">
-          <div><p class="eyebrow">03 / EDITING SAMPLES</p><h2 id="latest-title">My editing style<span class="accent">.</span></h2></div>
+          <div><p class="eyebrow">04 / EDITING SAMPLES</p><h2 id="latest-title">My editing style<span class="accent">.</span></h2></div>
           <p>Four recent videos that show my editing style: the hook, the pacing, the captions, and the payoff.</p>
         </div>
-        <div class="video-grid latest-grid mobile-slides" id="editing-slides" aria-label="Editing samples" tabindex="0">
+        <div class="video-grid latest-grid mobile-slides" id="editing-slides" role="group" aria-label="Editing samples" tabindex="0">
           <article class="video-card">
             <video controls playsinline preload="none" poster="media/gta6-boyfriend-simulator.jpg" aria-label="GTA 6 boyfriend simulator video"><source src="media/gta6-boyfriend-simulator.mp4" type="video/mp4">Your browser does not support video playback.</video>
-            <div class="card-copy"><div class="card-meta"><span>TECH CULTURE / SKIT</span><time datetime="2026-11-21">NOV 21</time></div><h3>GTA 6 boyfriend simulator</h3><p>Talking-head video on GTA 6 turning players into good boyfriends, with gameplay stills and captions.</p></div>
+            <div class="card-copy"><div class="card-meta"><span>TECH CULTURE / SKIT</span><time datetime="2026-11-21">NOV 21</time></div><h3>GTA 6 boyfriend simulator</h3><p>GTA 6 has players buying flowers, and some of them are not happy about it.</p></div>
           </article>
           <article class="video-card">
             <video controls playsinline preload="none" poster="media/jensen-huang-scandal.jpg" aria-label="Jensen Huang's scandal isn't the real story video"><source src="media/jensen-huang-scandal.mp4" type="video/mp4">Your browser does not support video playback.</video>
-            <div class="card-copy"><div class="card-meta"><span>AI NEWS / REMIX</span><time datetime="2026-11-22">NOV 22</time></div><h3>Jensen Huang's scandal isn't the real story</h3><p>Talking-head commentary under the title Jensen Huang's Scandal Isn't The Real Story.</p></div>
+            <div class="card-copy"><div class="card-meta"><span>AI NEWS / REMIX</span><time datetime="2026-11-22">NOV 22</time></div><h3>Jensen Huang's scandal isn't the real story</h3><p>Commentary that takes the Nvidia headlines to a bigger question: how much power is too much?</p></div>
           </article>
           <article class="video-card">
             <video controls playsinline preload="none" poster="media/jensen-returns.jpg" aria-label="Jensen returns as Nvidia CEO video"><source src="media/jensen-returns.mp4" type="video/mp4">Your browser does not support video playback.</video>
-            <div class="card-copy"><div class="card-meta"><span>AI NEWS / COMMENTARY</span><time datetime="2026-11-23">NOV 23</time></div><h3>Jensen returns as Nvidia CEO</h3><p>On-camera commentary with a story arc.</p></div>
+            <div class="card-copy"><div class="card-meta"><span>AI NEWS / COMMENTARY</span><time datetime="2026-11-23">NOV 23</time></div><h3>Jensen returns as Nvidia CEO</h3><p>How one CEO coming back moved Nvidia's stock, told in 42 seconds.</p></div>
           </article>
           <article class="video-card">
             <video controls playsinline preload="none" poster="media/fake-countdown-timers.jpg" aria-label="Fake countdown timers video"><source src="media/fake-countdown-timers.mp4" type="video/mp4">Your browser does not support video playback.</video>
-            <div class="card-copy"><div class="card-meta"><span>PRODUCT DESIGN / COMMENTARY</span><time datetime="2026-11-24">NOV 24</time></div><h3>Fake countdown timers</h3><p>A visual breakdown of a familiar product trick.</p></div>
+            <div class="card-copy"><div class="card-meta"><span>PRODUCT DESIGN / COMMENTARY</span><time datetime="2026-11-24">NOV 24</time></div><h3>Fake countdown timers</h3><p>How fake "limited time" clocks push you to buy, with real examples.</p></div>
           </article>
         </div>
         <div class="slide-controls" data-slides="editing-slides"><span class="slide-hint">Swipe to explore</span><span class="slide-count" aria-live="polite">01 / 04</span><button type="button" class="slide-prev" aria-label="Previous editing video">←</button><button type="button" class="slide-next" aria-label="Next editing video">→</button></div>
@@ -187,7 +267,7 @@
 
     <section class="approach section-pad wrap" aria-labelledby="approach-title">
       <div class="section-head">
-        <div><p class="eyebrow">04 / MY PROCESS</p><h2 id="approach-title">From product to post<span class="accent">.</span></h2></div>
+        <div><p class="eyebrow">05 / MY PROCESS</p><h2 id="approach-title">From product to post<span class="accent">.</span></h2></div>
         <p>A simple process that keeps the product clear and the video watchable.</p>
       </div>
       <div class="approach-grid">
@@ -198,7 +278,7 @@
     </section>
 
     <section class="about section-pad wrap" id="about" aria-labelledby="about-title">
-      <div><p class="eyebrow">05 / ABOUT NONSO</p><h2 id="about-title">Creator brain.<br>Builder brain<span class="accent">.</span></h2></div>
+      <div><p class="eyebrow">06 / ABOUT NONSO</p><h2 id="about-title">Creator brain.<br>Builder brain<span class="accent">.</span></h2></div>
       <div class="about-copy">
         <p>I'm Nonso, a CS student, software builder, and UGC creator based in Halifax, Canada.</p>
         <p>Building software helps me spot what makes a tool useful. Making videos helps me explain it in a way that feels natural on social. I bring both sides to every tech story I make.</p>
@@ -208,10 +288,10 @@
 
     <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact-inner">
-        <p class="eyebrow">06 / CONTACT</p>
+        <p class="eyebrow">07 / CONTACT</p>
         <h2 id="contact-title">Have an app worth showing?</h2>
         <p>Send the product, your audience, and what you want the video to do. I'll take it from there.</p>
-        <a class="button dark contact-cta" href="mailto:nonsoekwsocials@gmail.com?subject=UGC%20project%20for%20Nonso">Email me about a project <span aria-hidden="true">↗</span></a>
+        <a class="button dark contact-cta" href="mailto:nonsoekwsocials@gmail.com?subject=UGC%20project%20for%20Nonso&amp;body=Product%3A%0AAudience%3A%0AGoal%3A%0ADeadline%3A%0ABudget%3A%0A">Email me about a project <span aria-hidden="true">↗</span></a>
         <p class="contact-address"><a href="mailto:nonsoekwsocials@gmail.com">nonsoekwsocials@gmail.com</a></p>
         <div class="contact-links">
           <a href="https://www.instagram.com/nonsocodes_/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>

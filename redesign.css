@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap');
 :root{--paper:#f8f7f3;--ink:#17191a;--muted:#636b6a;--green:#cdf454;--line:#d8d9d2;--panel:#101112;--dark:#101112}
 body{background:var(--paper);color:var(--ink)}.wrap{width:min(100% - 64px,1240px)}
 .site-header{height:76px;background:#101112;color:#fff;border-color:#333638;padding-inline:max(32px,calc((100vw - 1240px)/2))}
@@ -42,12 +41,6 @@ h1{font-size:clamp(70px,7.5vw,122px);line-height:.94;letter-spacing:-.085em;marg
 .contact-address{margin:18px auto 0;font-weight:700}
 .contact-address a{color:#111;text-decoration:underline;text-underline-offset:3px}
 video:focus-visible{outline:3px solid var(--green);outline-offset:3px}
-.campaign-analytics{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
-.campaign-label{margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#566512}
-.campaign-analytics dl{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;margin:0}
-.campaign-analytics div{min-width:0}
-.campaign-analytics dt{font-size:10px;font-weight:700;letter-spacing:.04em;color:#636b6a}
-.campaign-analytics dd{margin:2px 0 0;font:700 18px/1.1 'Space Grotesk',Arial,sans-serif;letter-spacing:-.04em;color:#17191a}
 @media(max-width:1100px){.partners{display:flex}.partner-list{margin-top:0;flex-wrap:wrap;justify-content:center}}
 .brand-preview:after{content:'';position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#0008);pointer-events:none}.brand-preview .brand-still{object-position:center 35%}.brand-grid .card-meta{gap:12px;flex-wrap:wrap}.brand-grid .card-meta span:last-child{color:#70796c}
 @media(max-width:1000px){.hero{grid-template-columns:1fr .85fr;min-height:590px}.portrait-card,.portrait-card img{min-height:590px}.hero-copy{padding-block:75px}.hero h1{font-size:clamp(60px,7.8vw,88px)}h1 em{white-space:normal}}
@@ -62,3 +55,47 @@ video:focus-visible{outline:3px solid var(--green);outline-offset:3px}
   .mobile-slides::-webkit-scrollbar{display:none}.mobile-slides .video-card{width:100%;max-width:none;scroll-snap-align:start}.mobile-slides video,.mobile-slides .load-video{aspect-ratio:9/16}
   .slide-controls{display:flex;align-items:center;gap:9px;margin-top:17px}.slide-hint{flex:1;color:#667064;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.slide-count{font:700 12px 'Space Grotesk',Arial,sans-serif;letter-spacing:.05em;white-space:nowrap;margin-right:5px}.slide-controls button{width:42px;height:42px;border:1px solid #8c9686;border-radius:50%;background:transparent;color:inherit;cursor:pointer;font-size:19px;line-height:1}.slide-controls button:not(:disabled):hover{background:var(--green);border-color:var(--green);color:#111}.slide-controls button:disabled{opacity:.35;cursor:default}.latest .slide-hint{color:#a8b2a7}.latest .slide-controls button{border-color:#626d60}
 }
+
+/* Campaign results panel */
+.results{margin-top:34px}.results-title{margin:0 0 14px;font-size:22px;letter-spacing:-.045em}.results-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+
+/* Instagram section */
+.instagram{background:#101112;color:#f6f7f2;scroll-margin-top:88px}
+.instagram .eyebrow{color:var(--green);text-transform:none}
+.instagram h2{font-size:clamp(34px,4.4vw,58px);letter-spacing:-.06em;line-height:1;margin:14px 0 16px}
+.ig-total{display:block;font-size:clamp(84px,13vw,168px);letter-spacing:-.08em;line-height:.9;color:var(--green);margin-bottom:10px}
+.ig-intro{margin:0;color:#a6afaa;font-size:17px;line-height:1.55}
+.reel-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:44px}
+.reel-groups h3{font-size:22px;letter-spacing:-.045em;margin:0 0 12px}
+.reel-list{list-style:none;margin:0;padding:0;border-top:1px solid #333837}
+.reel-list li{border-bottom:1px solid #333837}
+.reel-row{display:grid;grid-template-columns:104px minmax(0,1fr) 24px;align-items:center;gap:14px;min-height:76px;padding:12px 4px;text-decoration:none;transition:background .2s}
+.reel-row:hover{background:#202324}.reel-row:hover .reel-go{color:var(--green)}
+.reel-views{font:700 30px/1 'Space Grotesk',Arial,sans-serif;letter-spacing:-.06em;color:var(--green)}
+.reel-views small{display:block;margin-top:5px;font:700 12px/1 'DM Sans',Arial,sans-serif;letter-spacing:.02em;color:#a6afaa}
+.reel-info strong{display:block;font-size:16px;line-height:1.3}.reel-info span{display:block;margin-top:3px;font-size:13px;color:#a6afaa}
+.reel-go{font-size:18px;color:#a6afaa;text-align:right}
+.ig-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:28px}.ig-foot p{margin:0;font-size:13px;color:#a6afaa}
+
+/* Readability and tap targets */
+.eyebrow,.hero .eyebrow,.card-meta,.marquee .wrap,.portrait-card figcaption,.slide-hint,.tab-stats dt{font-size:12px}
+.card-copy p{font-size:14px}
+.approach-grid article>span,.about .eyebrow,.approach .eyebrow,.brand-work .eyebrow,.tab-feature>.eyebrow{color:#566512}
+.brand-grid .card-meta span:last-child{color:#5c655a}
+.card-meta{align-items:center;flex-wrap:wrap}
+.featured-reels .card-meta a{display:inline-flex;align-items:center;min-height:44px;margin-block:-14px}
+nav a,.contact-links a,.contact-address a,.site-footer a{display:inline-flex;align-items:center;min-height:44px}
+.nav-cta{gap:5px;padding-block:0}
+.slide-controls button{width:44px;height:44px}.load-video button{min-height:44px}
+.contact p.contact-address{margin:16px auto 0}.contact .contact-links{margin-top:8px}
+@media(max-width:700px){
+  .results-stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}
+  .reel-groups{grid-template-columns:1fr;gap:36px;margin-top:34px}
+  .reel-row{grid-template-columns:86px minmax(0,1fr) 20px;gap:10px;min-height:70px}.reel-views{font-size:26px}
+  .instagram{scroll-margin-top:80px}
+  .ig-foot .button{width:100%}
+  nav a:nth-child(2){display:inline-flex}
+  .marquee .wrap{font-size:12px}
+}
+@media(max-width:460px){.hero-actions .button{font-size:13px;flex:1 1 140px}.hero .eyebrow{letter-spacing:.14em}}
+@media(max-width:360px){nav a{font-size:12px;letter-spacing:0}.nav-cta{padding:0 11px}.tab-stats dt{font-size:12px;letter-spacing:0}}

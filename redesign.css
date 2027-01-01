@@ -42,6 +42,19 @@ h1{font-size:clamp(70px,7.5vw,122px);line-height:.94;letter-spacing:-.085em;marg
 .contact-address{margin:18px auto 0;font-weight:700}
 .contact-address a{color:#111;text-decoration:underline;text-underline-offset:3px}
 video:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.ig-stats{background:#f8f7f3;color:#17191a}
+.ig-stats .eyebrow a{color:#64754b;text-decoration:none}
+.ig-stats h2{font-size:clamp(36px,8vw,68px);letter-spacing:-.07em;line-height:.98;margin:10px 0 8px;max-width:14ch}
+.ig-stats-exact{margin:0 0 28px;color:#424844;font-size:16px}
+.ig-stats h3{font-size:28px;letter-spacing:-.05em;margin:28px 0 12px}
+.ig-stats-period{margin:-4px 0 14px;color:#636b6a;font-size:14px}
+.reel-stat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.reel-stat-card{display:flex;flex-direction:column;gap:2px;min-width:0;padding:16px 14px 14px;border:1px solid var(--line);border-radius:4px;background:#efeee8;color:#17191a;text-decoration:none}
+.reel-stat-card strong{font:700 clamp(28px,7vw,40px)/1 'Space Grotesk',Arial,sans-serif;letter-spacing:-.06em;color:#17191a}
+.reel-stat-card span,.reel-stat-card time{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#636b6a}
+.reel-stat-card .reel-stat-link{margin-top:10px;color:#17191a;text-transform:none;letter-spacing:0;font-size:13px}
+.reel-stat-card:hover{border-color:#101112}
+@media(min-width:768px){.reel-stat-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.ig-stats h2{max-width:none}}
 .campaign-analytics{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
 .campaign-label{margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#566512}
 .campaign-analytics dl{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;margin:0}
